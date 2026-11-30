@@ -1,0 +1,10 @@
+
+.grid-background {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:linear-gradient(#e51c2a1f 1px, transparent 1px) ,linear-gradient(90deg,#e51c2a1f 1px,transparent 1px);
+    background-size: 35px 35px;
+    mask-image: radial-gradient(ellipse at center,black 0%,#000000b3 45%,transparent 85%);
+    -webkit-mask-image: radial-gradient(ellipse at center,black 0%,#000000b3 45%,transparent 85%);
+}

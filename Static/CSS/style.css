@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* -------------------------------------------------- | i n d e x | -------------------------------------------------- */
+
+/* ---------------------------------- | Cor De Fundo | ---------------------------------- */
+
+.index {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(to right,#7b7b7b,#dadada,#adadad );
+    position: relative;
+    z-index: -1;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+/* ---------- | linhas Primarias | ---------- */
+
+.index::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -100%;
+    background: repeating-linear-gradient( 100deg,transparent 0px,transparent 110px,#6a6a6a43 111px,#65656536 114px,transparent 115px,transparent 250px);
+    animation: moverLinhas 15s linear infinite;
+}
+
+/* ---------- | linhas Segundarias | ---------- */
+
+.index::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -100%;
+    background: repeating-linear-gradient(100deg,transparent 0px,transparent 190px,#3e3e3e2b 191px,#3d3d3d2b 196px,transparent 197px,transparent 350px);
+    animation: moverLinhas 25s linear infinite;
+}
+
+/* ---------- | Aplicacao da Animacao | ---------- */
+
+@keyframes moverLinhas {
+    from {
+        transform: translateX(-150px);
+    }
+
+    to {
+        transform: translateX(150px);
+    }
+}
+
